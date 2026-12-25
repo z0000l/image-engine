@@ -1,0 +1,79 @@
+{
+  "ssim_min": 0.9,
+  "prompts": {
+    "long": "A wide cinematic photograph of a busy night market in an old harbor town, shot on a full-frame camera with a 35mm lens at f/2.0. In the foreground a young woman with shoulder-length black hair, a red wool scarf and a grey trench coat stands at a noodle stall, holding a paper bowl in both hands while steam rises past her face. Behind her an elderly vendor with a white apron and rolled-up sleeves ladles broth from a large aluminium pot, his glasses fogged by the steam. Strings of warm paper lanterns hang across the narrow street, orange, yellow and pale pink, and their light reflects in the wet cobblestones after the rain. On the left side a wooden sign reads \"HARBOR NOODLES SINCE 1962\" in hand-painted white letters, and a smaller chalkboard below lists prices: beef 12, fish 10, vegetables 8. On the right a fruit seller arranges pyramids of oranges, green apples and dragon fruit under a striped awning; a tabby cat sleeps on an upturned crate next to him. Further back, crowds of people in coats and umbrellas walk between the stalls, slightly out of focus, and a bicycle with a basket of flowers leans against a lamp post. Above the rooftops the masts of fishing boats are visible against a deep blue sky with a thin crescent moon and a few faint stars. The atmosphere is calm and nostalgic, with soft mist, gentle film grain, natural skin texture, accurate hands with five fingers, realistic fabric folds and fine details in the wet stone, the lantern paper and the steam. Color palette: warm amber and red highlights against cool blue shadows, balanced exposure, no harsh clipping. Composition follows the rule of thirds, the woman placed on the left third, the vendor in the middle ground, leading lines formed by the lantern strings and the street converging toward a small illuminated shrine at the end of the alley. Small details: a steaming kettle on a charcoal brazier, chopsticks in a tin cup, a handwritten receipt pinned to the stall, puddles with ripples from dripping eaves, a child in a yellow raincoat pointing at a goldfish tank, an old radio on a shelf, and a poster for a summer festival peeling from a brick wall. Lighting is mixed: practical lantern light, the cold glow of a vending machine, and a faint moonlight rim on the rooftops. Overall: photorealistic, highly detailed, sharp focus on the woman's eyes, professional color grading, editorial travel photography."
+  },
+  "nan_probe": {
+    "prompt": "long",
+    "width": 512,
+    "height": 512,
+    "seed": 7,
+    "steps": 4,
+    "min_tokens": 400
+  },
+  "cases": [
+    {
+      "id": "moss-single",
+      "model": "moss",
+      "quality": false,
+      "width": 1024,
+      "height": 1024,
+      "seed": 1234,
+      "prompt": "Portrait photo of a middle-aged man with a short grey beard and a navy knit sweater, sitting by a window in a small cafe, soft morning light, shallow depth of field, natural skin texture",
+      "steps": 4
+    },
+    {
+      "id": "moss-layout",
+      "model": "moss",
+      "quality": false,
+      "width": 1216,
+      "height": 832,
+      "seed": 2024,
+      "prompt": "{\"scene\": \"a sunny school rooftop at noon, chain-link fence, blue sky with white clouds\", \"style\": \"clean anime illustration, soft shading\", \"characters\": [{\"position\": \"left\", \"description\": \"tall girl with long silver hair, blue sailor uniform, holding a bento box, smiling\"}, {\"position\": \"center\", \"description\": \"short boy with messy brown hair, white shirt, red tie, reading a paperback book\"}, {\"position\": \"right\", \"description\": \"girl with short pink hair and glasses, cardigan, waving with her right hand\"}], \"text\": {\"content\": \"LUNCH CLUB\", \"location\": \"painted on the water tank in the background\"}, \"camera\": \"eye level, full body shots of all three, wide angle\"}",
+      "steps": 4
+    },
+    {
+      "id": "moss-long",
+      "model": "moss",
+      "quality": false,
+      "width": 832,
+      "height": 1216,
+      "seed": 77,
+      "prompt": "long",
+      "steps": 4
+    },
+    {
+      "id": "moss-crown-edit",
+      "model": "moss",
+      "quality": false,
+      "seed": 99,
+      "steps": 12,
+      "reference": {
+        "fixture": "fixtures/reference.jpg",
+        "edit_lora": "crown_anime2real_v1_r64"
+      },
+      "prompt": "turn the illustration into a realistic photo of the same person, same pose, same clothes and background"
+    },
+    {
+      "id": "anima-smoke",
+      "model": "anima",
+      "quality": false,
+      "width": 512,
+      "height": 512,
+      "seed": 1,
+      "prompt": "1girl, solo",
+      "steps": 10
+    },
+    {
+      "id": "zit-smoke",
+      "model": "zit",
+      "quality": false,
+      "width": 512,
+      "height": 512,
+      "seed": 1,
+      "prompt": "a red bicycle leaning against a white wall, sunny afternoon",
+      "steps": 9
+    }
+  ],
+  "comment": "Every case pins seed and steps, so the slot and the baseline run the same request."
+}

@@ -1,0 +1,8 @@
+[
+ {"id": 11757472, "rating": "g", "image_width": 1920, "image_height": 1080, "large_file_url": "https://cdn.donmai.us/sample/aa/bb/sample-1.jpg", "file_url": "https://cdn.donmai.us/original/aa/bb/1.png", "tag_string": "example_shrine no_humans scenery"},
+ {"id": 11757473, "rating": "s", "image_width": 1920, "image_height": 1080, "large_file_url": "https://cdn.donmai.us/sample/aa/bb/sample-2.jpg"},
+ {"id": 11757474, "rating": "g", "image_width": 900, "image_height": 1400, "large_file_url": "https://cdn.donmai.us/sample/aa/bb/sample-3.jpg"},
+ {"id": 11757475, "rating": "g", "image_width": 1600, "image_height": 900},
+ {"id": 11757476, "rating": "g", "image_width": 500, "image_height": 300, "large_file_url": "https://cdn.donmai.us/sample/aa/bb/sample-5.jpg"},
+ {"id": 11757477, "rating": "g", "image_width": 2400, "image_height": 1350, "large_file_url": "https://cdn.donmai.us/sample/aa/bb/sample-6.jpg"}
+]

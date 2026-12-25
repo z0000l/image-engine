@@ -1,0 +1,7 @@
+{"batchcomplete": true, "query": {"pages": [
+ {"pageid": 10101, "ns": 6, "title": "File:Scene ScienceLab.jpg", "imagerepository": "local", "imageinfo": [{"size": 412345, "width": 2048, "height": 1152, "url": "https://wiki.example.com/images/1/1a/Scene_ScienceLab.jpg", "descriptionurl": "https://wiki.example.com/wiki/File:Scene_ScienceLab.jpg", "mime": "image/jpeg"}]},
+ {"pageid": 10104, "ns": 6, "title": "File:Scene ScienceLab Night.jpg", "imagerepository": "local", "imageinfo": [{"size": 402345, "width": 2048, "height": 1152, "url": "https://wiki.example.com/images/2/2b/Scene_ScienceLab_Night.jpg", "descriptionurl": "https://wiki.example.com/wiki/File:Scene_ScienceLab_Night.jpg", "mime": "image/jpeg"}]},
+ {"pageid": 10102, "ns": 6, "title": "File:Daily Chores with the Science Club.jpg", "imagerepository": "local", "imageinfo": [{"size": 90000, "width": 512, "height": 288, "url": "https://wiki.example.com/images/3/3c/Daily.jpg", "descriptionurl": "https://wiki.example.com/wiki/File:Daily.jpg", "mime": "image/jpeg"}]},
+ {"pageid": 10103, "ns": 6, "title": "File:Hero Icon.png", "imagerepository": "local", "imageinfo": [{"size": 30000, "width": 800, "height": 900, "url": "https://wiki.example.com/images/4/4d/Hero_Icon.png", "descriptionurl": "https://wiki.example.com/wiki/File:Hero_Icon.png", "mime": "image/png"}]},
+ {"ns": 6, "title": "File:Missing.jpg", "missing": true}
+]}}

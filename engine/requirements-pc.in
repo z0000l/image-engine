@@ -1,0 +1,19 @@
+# What the engine needs on a Windows PC besides PyTorch, which tools/install_pc.py picks for the card. The versions are
+# those of the Mac (requirements.lock). Written out with:
+#   uv pip compile requirements-pc.in -c requirements.lock --python-platform x86_64-pc-windows-msvc --python-version 3.12 --only-binary :all: --no-annotate -o requirements-pc.lock
+huggingface_hub
+numpy
+opencv-python
+pillow
+safetensors
+tokenizers
+tqdm
+transformers
+# PyTorch's own, so that only PyTorch comes from its index
+filelock
+fsspec
+jinja2
+networkx
+setuptools
+sympy
+typing_extensions

@@ -1,0 +1,17 @@
+# weights, environments and caches (large, rebuilt from upstream)
+engine/.venv/
+engine/.venv-unfinished
+engine/.venv-lock
+engine/.venv-prev/
+engine/.venv-prev.new/
+engine/.state/
+engine/models/
+# side-by-side engine slots built by engine/model_update (code + venv + hard-linked models)
+engine-slots/
+.hf-home/
+__pycache__/
+*.log
+.DS_Store
+# made by tools/try.cmd
+/result/
+/result.zip

@@ -1,0 +1,5 @@
+{"batchcomplete": true, "continue": {"sroffset": 3, "continue": "-||"}, "query": {"searchinfo": {"totalhits": 3}, "search": [
+ {"ns": 6, "title": "File:Scene ScienceLab.jpg", "pageid": 10101, "size": 0, "wordcount": 0, "snippet": "", "timestamp": "2023-02-01T00:00:00Z"},
+ {"ns": 6, "title": "File:Daily Chores with the Science Club.jpg", "pageid": 10102, "size": 0, "wordcount": 0, "snippet": "", "timestamp": "2023-02-01T00:00:00Z"},
+ {"ns": 6, "title": "File:Hero Icon.png", "pageid": 10103, "size": 0, "wordcount": 0, "snippet": "", "timestamp": "2023-02-01T00:00:00Z"}
+]}}

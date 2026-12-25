@@ -1,0 +1,61 @@
+{
+  "type": "images",
+  "query": {
+    "original": "\u793a\u4f8b\u4efb\u52a1 \u79d1\u5b66\u90e8\u5b9e\u9a8c\u5ba4",
+    "altered": "\u793a\u4f8b\u4efb\u52a1 \u79d1\u5b66\u90e8 \u5b9e\u9a8c\u5ba4",
+    "spellcheck_off": false,
+    "show_strict_warning": false
+  },
+  "results": [
+    {
+      "type": "image_result",
+      "title": "\u79d1\u5b66\u90e8\u5b9e\u9a8c\u5ba4 - \u793a\u4f8b\u4efb\u52a1",
+      "url": "https://wiki.example.com/wiki/Science_Club",
+      "source": "wiki.example.com",
+      "page_fetched": "2026-11-02T08:15:30Z",
+      "thumbnail": {"src": "https://imgs.search.brave.com/aaa/thumb1.jpg", "width": 500, "height": 281},
+      "properties": {"url": "https://wiki.example.com/images/1/1a/Scene_ScienceLab.jpg", "placeholder": "https://imgs.search.brave.com/aaa/place1.jpg", "width": 1920, "height": 1080},
+      "meta_url": {"scheme": "https", "netloc": "wiki.example.com", "hostname": "wiki.example.com", "favicon": "https://imgs.search.brave.com/aaa/fav1.png", "path": "\u203a wiki \u203a Science_Club"},
+      "confidence": "high"
+    },
+    {
+      "type": "image_result",
+      "title": "Example Quest club room",
+      "url": "https://example.com/post/42",
+      "source": "example.com",
+      "page_fetched": "2026-10-20T10:00:00Z",
+      "thumbnail": {"src": "https://imgs.search.brave.com/bbb/thumb2.jpg", "width": 500, "height": 333},
+      "properties": {"url": "https://cdn.example.com/full/2.png", "placeholder": "https://imgs.search.brave.com/bbb/place2.jpg"},
+      "meta_url": {"scheme": "https", "netloc": "example.com", "hostname": "example.com", "favicon": "https://imgs.search.brave.com/bbb/fav2.png", "path": "\u203a post \u203a 42"},
+      "confidence": "medium"
+    },
+    {
+      "type": "image_result",
+      "title": "Same thumbnail again",
+      "url": "https://example.org/dup",
+      "source": "example.org",
+      "thumbnail": {"src": "https://imgs.search.brave.com/aaa/thumb1.jpg", "width": 500, "height": 281},
+      "properties": {"url": "https://example.org/dup.jpg", "width": 800, "height": 450},
+      "meta_url": {"hostname": "example.org"}
+    },
+    {
+      "type": "image_result",
+      "title": "Not https",
+      "url": "https://example.net/p",
+      "source": "example.net",
+      "thumbnail": {"src": "http://imgs.search.brave.com/ccc/thumb3.jpg", "width": 500, "height": 281},
+      "properties": {"url": "https://example.net/3.jpg", "width": 800, "height": 450}
+    },
+    {
+      "type": "image_result",
+      "title": "",
+      "url": "https://sub.example.jp/page",
+      "thumbnail": {"src": "https://imgs.search.brave.com/ddd/thumb4.jpg", "width": 500, "height": 281},
+      "properties": {"url": "http://plain.example.jp/4.jpg", "width": 640, "height": 360},
+      "meta_url": {"scheme": "https", "netloc": "sub.example.jp", "hostname": "sub.example.jp"}
+    },
+    "not an object",
+    {"type": "image_result", "title": "no thumbnail", "url": "https://example.com/x"}
+  ],
+  "extra": {"might_be_offensive": false}
+}

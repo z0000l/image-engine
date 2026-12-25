@@ -1,0 +1,219 @@
+{
+ "query": "example_student",
+ "post_count": 1200,
+ "tag": {
+  "name": "example_student",
+  "post_count": 1200,
+  "category": 4
+ },
+ "related_tags": [
+  {
+   "tag": {
+    "name": "blue_eyes",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.87
+  },
+  {
+   "tag": {
+    "name": "long_hair",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.85
+  },
+  {
+   "tag": {
+    "name": "hair_ornament",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.82
+  },
+  {
+   "tag": {
+    "name": "blue_hair",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.79
+  },
+  {
+   "tag": {
+    "name": "blush",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.72
+  },
+  {
+   "tag": {
+    "name": "x_hair_ornament",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.71
+  },
+  {
+   "tag": {
+    "name": "1girl",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.66
+  },
+  {
+   "tag": {
+    "name": "looking_at_viewer",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.56
+  },
+  {
+   "tag": {
+    "name": "solo",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.5
+  },
+  {
+   "tag": {
+    "name": "open_mouth",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.45
+  },
+  {
+   "tag": {
+    "name": "hair_between_eyes",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.41
+  },
+  {
+   "tag": {
+    "name": "skirt",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.38
+  },
+  {
+   "tag": {
+    "name": "shirt",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.37
+  },
+  {
+   "tag": {
+    "name": "long_sleeves",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.36
+  },
+  {
+   "tag": {
+    "name": "white_shirt",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.34
+  },
+  {
+   "tag": {
+    "name": "very_long_hair",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.33
+  },
+  {
+   "tag": {
+    "name": "bow",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.32
+  },
+  {
+   "tag": {
+    "name": "hairclip",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.31
+  },
+  {
+   "tag": {
+    "name": "small_breasts",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.3
+  },
+  {
+   "tag": {
+    "name": "dress",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.29
+  },
+  {
+   "tag": {
+    "name": "bakery_uniform",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.27
+  },
+  {
+   "tag": {
+    "name": "purple_eyes",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.24
+  },
+  {
+   "tag": {
+    "name": "hat",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.22
+  },
+  {
+   "tag": {
+    "name": "ribbon",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.2
+  },
+  {
+   "tag": {
+    "name": "blue_bow",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.18
+  },
+  {
+   "tag": {
+    "name": "scarf",
+    "post_count": 1000,
+    "category": 0
+   },
+   "frequency": 0.12
+  }
+ ]
+}

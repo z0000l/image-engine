@@ -1,0 +1,802 @@
+{
+  "components": {
+    "anima-aesthetic": {
+      "date": "2026-10-26T16:39:20Z",
+      "files": {
+        ".gitattributes": {
+          "sha256": "caf3ca02d5e883f643e939cbed54f94237f94c171797f0dfea5e25c7e33315b3",
+          "sha256_source": "hashed",
+          "size": 1580
+        },
+        "README.md": {
+          "sha256": "a17321a9a5b04efb1a3586ce0713038d9adc89e4f1d8ecc2e4914c057edda4d5",
+          "sha256_source": "hashed",
+          "size": 2950
+        },
+        "mflux_model.json": {
+          "sha256": "cf0474456f82c978ee9edd29b40fd570021a892d32ade658a734bd5109c075a3",
+          "sha256_source": "hashed",
+          "size": 457
+        },
+        "text_encoder/0.safetensors": {
+          "sha256": "9c71ceda61e4a591673366db4d7473ab109705f1786755602ed202a80e08cd34",
+          "sha256_source": "hf-metadata",
+          "size": 1192133524
+        },
+        "text_encoder/model.safetensors.index.json": {
+          "sha256": "ec711e75f5a6fd36648bb8bd5d29f58780b3ffa201ba36c78a4fed53baed3b8c",
+          "sha256_source": "hashed",
+          "size": 17872
+        },
+        "tokenizer/chat_template.jinja": {
+          "sha256": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5",
+          "sha256_source": "hashed",
+          "size": 4116
+        },
+        "tokenizer/tokenizer.json": {
+          "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+          "sha256_source": "hf-metadata",
+          "size": 11422650
+        },
+        "tokenizer/tokenizer_config.json": {
+          "sha256": "cbea7bca9904d56693d2226b00fd564e3be053609d1e50f8f1885510f0f6e790",
+          "sha256_source": "hashed",
+          "size": 695
+        },
+        "tokenizer_2/tokenizer.json": {
+          "sha256": "2432e8aa83414a69884a5cbd54a68f528c042d1f30780affbefcbb85091f022e",
+          "sha256_source": "hashed",
+          "size": 2424069
+        },
+        "tokenizer_2/tokenizer_config.json": {
+          "sha256": "92c83242287206d4bd87e499cf986efa1ec45749cc5a4f8646ee599de098a884",
+          "sha256_source": "hashed",
+          "size": 2369
+        },
+        "transformer/0.safetensors": {
+          "sha256": "1990e715ef3907d0d814ed751324e1d4fb0fe4a54325b699e9110dbd2621ab25",
+          "sha256_source": "hf-metadata",
+          "size": 2147125629
+        },
+        "transformer/1.safetensors": {
+          "sha256": "b2b70724672b256819215a4484846c3e8025a1e2caa99671f21365effe722aa1",
+          "sha256_source": "hf-metadata",
+          "size": 383519940
+        },
+        "transformer/model.safetensors.index.json": {
+          "sha256": "922b5e090e3b42ba5439443ff9506fe9fa4bdfe8a97c683f0fd79aad846a6c46",
+          "sha256_source": "hashed",
+          "size": 74850
+        },
+        "vae/0.safetensors": {
+          "sha256": "05042dfa867cb6b7c35e8099b3a6b911ba397e6fde95bebda6549cbb133c5cdc",
+          "sha256_source": "hf-metadata",
+          "size": 253586147
+        },
+        "vae/model.safetensors.index.json": {
+          "sha256": "dbbfbc6a73de55a187db4d28a3e5c34aae2916ed77e6ff2b4b4325ec5831a6d3",
+          "sha256_source": "hashed",
+          "size": 13512
+        }
+      },
+      "flags": [],
+      "kind": "hf",
+      "mirror": true,
+      "path": "models/anima-aesthetic-q8",
+      "present": true,
+      "repo": "mflux-community/anima-aesthetic-mflux-q8",
+      "revision": "bcc608bfb661932193afd82f38d96039db74aa78",
+      "scope": "smoke",
+      "upstream": {
+        "repo": "circlestone-labs/Anima",
+        "revision": "f973fc41ec7545364ac9776c2440285f43ff2a30"
+      }
+    },
+    "anima-turbo": {
+      "date": "2026-10-26T16:00:28Z",
+      "files": {
+        ".gitattributes": {
+          "sha256": "caf3ca02d5e883f643e939cbed54f94237f94c171797f0dfea5e25c7e33315b3",
+          "sha256_source": "hashed",
+          "size": 1580
+        },
+        "README.md": {
+          "sha256": "ba0e80b1d55fe2bd37bde75499f0a5c00f05840d749bb0852761e9d3fa3d4287",
+          "sha256_source": "hashed",
+          "size": 2894
+        },
+        "mflux_model.json": {
+          "sha256": "3194e85aef8dbe47afc8a5247384310e3e6989b02f66c439741729f37423aa10",
+          "sha256_source": "hashed",
+          "size": 453
+        },
+        "text_encoder/0.safetensors": {
+          "sha256": "9c71ceda61e4a591673366db4d7473ab109705f1786755602ed202a80e08cd34",
+          "sha256_source": "hf-metadata",
+          "size": 1192133524
+        },
+        "text_encoder/model.safetensors.index.json": {
+          "sha256": "ec711e75f5a6fd36648bb8bd5d29f58780b3ffa201ba36c78a4fed53baed3b8c",
+          "sha256_source": "hashed",
+          "size": 17872
+        },
+        "tokenizer/chat_template.jinja": {
+          "sha256": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5",
+          "sha256_source": "hashed",
+          "size": 4116
+        },
+        "tokenizer/tokenizer.json": {
+          "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+          "sha256_source": "hf-metadata",
+          "size": 11422650
+        },
+        "tokenizer/tokenizer_config.json": {
+          "sha256": "cbea7bca9904d56693d2226b00fd564e3be053609d1e50f8f1885510f0f6e790",
+          "sha256_source": "hashed",
+          "size": 695
+        },
+        "tokenizer_2/tokenizer.json": {
+          "sha256": "2432e8aa83414a69884a5cbd54a68f528c042d1f30780affbefcbb85091f022e",
+          "sha256_source": "hashed",
+          "size": 2424069
+        },
+        "tokenizer_2/tokenizer_config.json": {
+          "sha256": "92c83242287206d4bd87e499cf986efa1ec45749cc5a4f8646ee599de098a884",
+          "sha256_source": "hashed",
+          "size": 2369
+        },
+        "transformer/0.safetensors": {
+          "sha256": "6e17ea2372ffd6b837fb22fecbc8dc024013490dccf4fb490961119d0ef8e676",
+          "sha256_source": "hf-metadata",
+          "size": 2147125629
+        },
+        "transformer/1.safetensors": {
+          "sha256": "60a913236b8b2d49f04e72da09baefeffcba4825cbc6cb824d135b16c54c4650",
+          "sha256_source": "hf-metadata",
+          "size": 383519940
+        },
+        "transformer/model.safetensors.index.json": {
+          "sha256": "922b5e090e3b42ba5439443ff9506fe9fa4bdfe8a97c683f0fd79aad846a6c46",
+          "sha256_source": "hashed",
+          "size": 74850
+        },
+        "vae/0.safetensors": {
+          "sha256": "05042dfa867cb6b7c35e8099b3a6b911ba397e6fde95bebda6549cbb133c5cdc",
+          "sha256_source": "hf-metadata",
+          "size": 253586147
+        },
+        "vae/model.safetensors.index.json": {
+          "sha256": "dbbfbc6a73de55a187db4d28a3e5c34aae2916ed77e6ff2b4b4325ec5831a6d3",
+          "sha256_source": "hashed",
+          "size": 13512
+        }
+      },
+      "flags": [],
+      "kind": "hf",
+      "mirror": true,
+      "path": "models/anima-turbo-q8",
+      "present": true,
+      "repo": "mflux-community/anima-turbo-mflux-q8",
+      "revision": "02978337f7bd0b32d5e0ce6c189b79300fe81ff2",
+      "scope": "smoke",
+      "upstream": {
+        "repo": "circlestone-labs/Anima",
+        "revision": "f973fc41ec7545364ac9776c2440285f43ff2a30"
+      }
+    },
+    "lora/MOSS_skin-tone_slider": {
+      "files": {
+        "MOSS_skin-tone_slider.safetensors": {
+          "sha256": "15ea9e043093b993ab32d3b45dfa496608d78d42fd8ceb6cdf393a913be0300f",
+          "sha256_source": "hashed",
+          "size": 12442032
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "user-lora",
+      "path": "models/loras",
+      "present": true,
+      "repo": null,
+      "scope": "moss"
+    },
+    "lora/Moss-RealismEnhancer-V1": {
+      "files": {
+        "Moss-RealismEnhancer-V1.safetensors": {
+          "sha256": "4a187913365a862503a4297d26248d95b440636b68e60239e68ffc952b737e70",
+          "sha256_source": "hashed",
+          "size": 72608464
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "user-lora",
+      "path": "models/loras",
+      "present": true,
+      "repo": null,
+      "scope": "moss"
+    },
+    "lora/crown_anime2real_v1_r64": {
+      "files": {
+        "crown_anime2real_v1_r64.json": {
+          "sha256": "423d7fb1e4b1a9359481547cd4e7ffeb758de391dc48b7de40484ff4e8cd3e56",
+          "sha256_source": "hashed",
+          "size": 144
+        },
+        "crown_anime2real_v1_r64.safetensors": {
+          "sha256": "6d7742d41ade2ea9742595fbafe97cdd90751874a98f15b66c933f0489e67fe7",
+          "sha256_source": "hashed",
+          "size": 297361136
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "user-lora",
+      "path": "models/loras",
+      "present": true,
+      "repo": null,
+      "scope": "moss"
+    },
+    "lora/moss_body_breast": {
+      "files": {
+        "moss_body_breast.safetensors": {
+          "sha256": "949f3d1ee8fb6911150ec049a6f947911f4d5dab15177f7abf9b846ce7a59cd6",
+          "sha256_source": "hashed",
+          "size": 37269136
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "user-lora",
+      "path": "models/loras",
+      "present": false,
+      "repo": null,
+      "scope": "moss"
+    },
+    "lora/moss_body_hips": {
+      "files": {
+        "moss_body_hips.safetensors": {
+          "sha256": "34619d96f31d42523be9aef11c31f04506134736d3d58dc4d5611c8ace7b52ad",
+          "sha256_source": "hashed",
+          "size": 12169024
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "user-lora",
+      "path": "models/loras",
+      "present": false,
+      "repo": null,
+      "scope": "moss"
+    },
+    "lora/moss_body_waist": {
+      "files": {
+        "moss_body_waist.safetensors": {
+          "sha256": "580a4c44541abaec56bcfe7712c476b45d33667d63cb48c9936415fa2e1244cf",
+          "sha256_source": "hashed",
+          "size": 36423204
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "user-lora",
+      "path": "models/loras",
+      "present": false,
+      "repo": null,
+      "scope": "moss"
+    },
+    "lora/moss_body_weight": {
+      "files": {
+        "moss_body_weight.safetensors": {
+          "sha256": "2e3ac80379c2f65ff5b3cce2cf8ac1eaf6ddd924a87d4bcddfcd1238378e1421",
+          "sha256_source": "hashed",
+          "size": 18196304
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "user-lora",
+      "path": "models/loras",
+      "present": false,
+      "repo": null,
+      "scope": "moss"
+    },
+    "lora/moss_boldline": {
+      "files": {
+        "moss_boldline.safetensors": {
+          "sha256": "a2b6df3e8f12d1ed21d89fddbd33eebfcf7eeaecae059e7c6b1f3731a9d62389",
+          "sha256_source": "hashed",
+          "size": 148720768
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "user-lora",
+      "path": "models/loras",
+      "present": false,
+      "repo": null,
+      "scope": "moss"
+    },
+    "lora/moss_depth_camera": {
+      "files": {
+        "moss_depth_camera.json": {
+          "sha256": "78ef3072acc51511b7f582655b9c66810463339d122c44b2814a014d8a8befc2",
+          "sha256_source": "hashed",
+          "size": 128
+        },
+        "moss_depth_camera.safetensors": {
+          "sha256": "e27db7c8e707cd1f2ff2e1335f3cefd7c56fda7efdd000af5e5fe2beb67d4078",
+          "sha256_source": "hashed",
+          "size": 290254336
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "user-lora",
+      "path": "models/loras",
+      "present": false,
+      "repo": null,
+      "scope": "moss"
+    },
+    "lora/moss_edit_hq": {
+      "files": {
+        "moss_edit_hq.json": {
+          "sha256": "10dede08d50317dd4d4d0fe1be9923af6d41e3cd8de209c1a3e547fc77390522",
+          "sha256_source": "hashed",
+          "size": 144
+        },
+        "moss_edit_hq.safetensors": {
+          "sha256": "1fbfae4eaaafc62c66a298e63e16fc5211566e1e3de1c58f83c35c6bc226c9f9",
+          "sha256_source": "hashed",
+          "size": 495514936
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "user-lora",
+      "path": "models/loras",
+      "present": false,
+      "repo": null,
+      "scope": "moss"
+    },
+    "matte-anime-seg": {
+      "date": null,
+      "files": {
+        "isnetis.onnx": {
+          "sha256": "f15622d853e8260172812b657053460e20806f04b9e05147d49af7bed31a6e99",
+          "sha256_source": "hashed",
+          "size": 176069933
+        }
+      },
+      "flags": [
+        "not on disk under models/: weights are in the Hugging Face cache"
+      ],
+      "kind": "hf",
+      "mirror": false,
+      "path": "models/matte",
+      "present": false,
+      "repo": "skytnt/anime-seg",
+      "revision": "493cb60893f47441b26ec4fb9a306bce9e342982",
+      "scope": "smoke",
+      "upstream": null
+    },
+    "mflux": {
+      "commit": "004bbae6493de13f41c9863d30f2296d2c1cd34e",
+      "kind": "python-package",
+      "scope": "moss",
+      "source": "https://github.com/filipstrand/mflux/archive/004bbae6493de13f41c9863d30f2296d2c1cd34e.tar.gz",
+      "version": "0.24.0"
+    },
+    "mlx": {
+      "commit": null,
+      "kind": "python-package",
+      "scope": "moss",
+      "source": "pypi",
+      "version": "0.32.4"
+    },
+    "mlx-metal": {
+      "commit": null,
+      "kind": "python-package",
+      "scope": "moss",
+      "source": "pypi",
+      "version": "0.32.4"
+    },
+    "moss": {
+      "date": "2026-10-22T00:14:34Z",
+      "files": {
+        ".gitattributes": {
+          "sha256": "caf3ca02d5e883f643e939cbed54f94237f94c171797f0dfea5e25c7e33315b3",
+          "sha256_source": "hashed",
+          "size": 1580
+        },
+        "README.md": {
+          "sha256": "957c3b02e5b03efba7a860e963bee0ec6e848421c05d33aebc0fc9c495f611f3",
+          "sha256_source": "hashed",
+          "size": 2952
+        },
+        "mflux_model.json": {
+          "sha256": "536158b42cecc78ed55e44351f4e5d7e4a72426c3128e0e707c370a39fe11369",
+          "sha256_source": "hashed",
+          "size": 477
+        },
+        "text_encoder/0.safetensors": {
+          "sha256": "98254128de8d55e25de833ff5a3be770568fbcdbd30d8d84f3caad12417412e6",
+          "sha256_source": "hf-metadata",
+          "size": 2124956932
+        },
+        "text_encoder/1.safetensors": {
+          "sha256": "e468ff6790a65c05714721a78eb516aa7ba3ab2e45b5d8cf99698bc369c4248f",
+          "sha256_source": "hf-metadata",
+          "size": 2123858632
+        },
+        "text_encoder/2.safetensors": {
+          "sha256": "81a923f2585ca11d9a1ce3be46ee65ad2163d2643151507377d44042dd09390a",
+          "sha256_source": "hf-metadata",
+          "size": 2123875343
+        },
+        "text_encoder/3.safetensors": {
+          "sha256": "8b03130b0d3dd77d6d0b655539d13583a4bf4d68f3a5252a80e29298d361c8c1",
+          "sha256_source": "hf-metadata",
+          "size": 2061132467
+        },
+        "text_encoder/model.safetensors.index.json": {
+          "sha256": "fabf7fccc658686c8224eebf87e0de4f0114f98e6ac91fa5e90b6e656e0248db",
+          "sha256_source": "hashed",
+          "size": 54192
+        },
+        "tokenizer/chat_template.jinja": {
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "sha256_source": "hashed",
+          "size": 7756
+        },
+        "tokenizer/tokenizer.json": {
+          "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+          "sha256_source": "hf-metadata",
+          "size": 19989325
+        },
+        "tokenizer/tokenizer_config.json": {
+          "sha256": "bee8eba30f0eb4af73c0fe2cd06d0f89b657d7819941c438157ec42f7c80ea87",
+          "sha256_source": "hashed",
+          "size": 1123
+        },
+        "transformer/0.safetensors": {
+          "sha256": "c09872e83d00ad4642cab7f0c4ce377216c1ffc391f3db3010bdcab5dd4db416",
+          "sha256_source": "hf-metadata",
+          "size": 2140808302
+        },
+        "transformer/1.safetensors": {
+          "sha256": "3e5ad3cd5b177e3c61aa3e2f1253e6555f0522ee05b7a0618c0d9520a6765cf8",
+          "sha256_source": "hf-metadata",
+          "size": 2129324635
+        },
+        "transformer/2.safetensors": {
+          "sha256": "9181c447a99b8baf6a5d24706577baa513ed94459d84097c2a30c6f05383c750",
+          "sha256_source": "hf-metadata",
+          "size": 1130281951
+        },
+        "transformer/model.safetensors.index.json": {
+          "sha256": "b2d12ad3bbb45a0d8ab1bf06eab1060cc4bb1dca4dccec5d5563ceb4b100edf5",
+          "sha256_source": "hashed",
+          "size": 50578
+        },
+        "vae/0.safetensors": {
+          "sha256": "db2e11f4960d8a85af3df7201eb76b6e167e27be4335a29ad888b2266923de03",
+          "sha256_source": "hf-metadata",
+          "size": 123240398
+        },
+        "vae/model.safetensors.index.json": {
+          "sha256": "832ed7169c0915288b73b3381f9deca52d76fb51b134677bd28c7d2eb27e966b",
+          "sha256_source": "hashed",
+          "size": 17547
+        }
+      },
+      "flags": [],
+      "kind": "hf",
+      "mirror": true,
+      "path": "models/q8",
+      "present": true,
+      "repo": "mflux-community/moss-image-sft-mflux-q8",
+      "revision": "c7c9f94ad909beee13d70a9358ed961e86aa35c9",
+      "scope": "moss",
+      "upstream": {
+        "repo": "OpenMOSS-Team/MOSS-Image-SFT",
+        "revision": "f972bd4b4b9e3852133cc5da954d87bc32cd8fb9"
+      }
+    },
+    "moss-dmd8": {
+      "date": null,
+      "files": {
+        "lora_latest.safetensors": {
+          "sha256": "be82ab2bef78194651815bb6de443cec67553e01c14559f2ad365449445f0452",
+          "sha256_source": "hashed",
+          "size": 1189176800
+        }
+      },
+      "flags": [
+        "no download metadata: revision unknown"
+      ],
+      "kind": "hf",
+      "mirror": false,
+      "path": "models/dmd8",
+      "present": true,
+      "repo": "lodestones/MOSS-Image-SFT-8-steps-dmd",
+      "revision": null,
+      "scope": "moss",
+      "upstream": null
+    },
+    "moss-turbo4": {
+      "date": null,
+      "files": {
+        "lora.safetensors": {
+          "sha256": "154c7f1455c3bf9925945c2f1ea2e4f09d0d0c67256081384a094b2b585f913f",
+          "sha256_source": "hf-metadata",
+          "size": 1189176752
+        }
+      },
+      "flags": [
+        "source repo unknown"
+      ],
+      "kind": "hf",
+      "mirror": false,
+      "path": "models/turbo4",
+      "present": true,
+      "repo": null,
+      "revision": "2ded95c37a029360245926fe72e475e30039bbfb",
+      "scope": "moss",
+      "upstream": null
+    },
+    "moss-vision": {
+      "files": {
+        "model.safetensors": {
+          "sha256": "90ce7a635dba6052ea96e7e9f3a4fe7d19e68512c3691bb602d305a86934493c",
+          "sha256_source": "hashed",
+          "size": 912053632
+        }
+      },
+      "flags": [],
+      "kind": "local",
+      "path": "models/q8-vision",
+      "present": true,
+      "scope": "moss",
+      "source": "tools_vision_extract.py (Qwen3.5 vision tower from a ComfyUI INT8 checkpoint)"
+    },
+    "outpaint-klein": {
+      "date": null,
+      "files": {
+        "model_index.json": {
+          "sha256": "51a76cb1cf3ed37423a1128c79c22faee8e6fbe7f5aaeb737f0a258930dbaac0",
+          "sha256_source": "hashed",
+          "size": 446
+        },
+        "scheduler/scheduler_config.json": {
+          "sha256": "067afb012cef64553a763447d1efd93daeffcc0123ca7e25b09f8de20b90762e",
+          "sha256_source": "hashed",
+          "size": 486
+        },
+        "text_encoder/config.json": {
+          "sha256": "214b4c29a0d975e9fddf9994a5673f22cb2c4c5750352f9227c2c3251ebeab40",
+          "sha256_source": "hashed",
+          "size": 1536
+        },
+        "text_encoder/generation_config.json": {
+          "sha256": "4347b1aeed2b2b78bc059920a0b7f5fec71482e1344952b76d7665d638d71f13",
+          "sha256_source": "hashed",
+          "size": 214
+        },
+        "text_encoder/model-00001-of-00002.safetensors": {
+          "sha256": "8c0506e7f4936fa7e26183a4fd8da4e2bdbc5990ba64ae441f965d51228f36ea",
+          "sha256_source": "hf-metadata",
+          "size": 4967215360
+        },
+        "text_encoder/model-00002-of-00002.safetensors": {
+          "sha256": "82f2bd839378541b0557bfabaf37c7d3d637071fdcb73302dedd7cf61162ce07",
+          "sha256_source": "hf-metadata",
+          "size": 3077766632
+        },
+        "text_encoder/model.safetensors.index.json": {
+          "sha256": "06b3d5319b6d76d1a4a2433419180016cfd54ed62d086a5e6567a809f8c82634",
+          "sha256_source": "hashed",
+          "size": 32855
+        },
+        "tokenizer/added_tokens.json": {
+          "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "sha256_source": "hashed",
+          "size": 707
+        },
+        "tokenizer/chat_template.jinja": {
+          "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+          "sha256_source": "hashed",
+          "size": 4168
+        },
+        "tokenizer/merges.txt": {
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "sha256_source": "hashed",
+          "size": 1671853
+        },
+        "tokenizer/special_tokens_map.json": {
+          "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "sha256_source": "hashed",
+          "size": 613
+        },
+        "tokenizer/tokenizer.json": {
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "sha256_source": "hf-metadata",
+          "size": 11422654
+        },
+        "tokenizer/tokenizer_config.json": {
+          "sha256": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0",
+          "sha256_source": "hashed",
+          "size": 5404
+        },
+        "tokenizer/vocab.json": {
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "sha256_source": "hashed",
+          "size": 2776833
+        },
+        "transformer/config.json": {
+          "sha256": "09733c74a3da6d17dd0a0472a091a8950c7c6935889c32c16cc800ede05029de",
+          "sha256_source": "hashed",
+          "size": 541
+        },
+        "transformer/diffusion_pytorch_model.safetensors": {
+          "sha256": "9f29f9edcfdae452a653ffb51a534ca4decd389952c225724ff3b94042612a6e",
+          "sha256_source": "hf-metadata",
+          "size": 7751109744
+        },
+        "vae/config.json": {
+          "sha256": "0d6dfb69ae95a5e2ac9836284bbb63d8b38ce67b25ba2dff380752b2a10ab948",
+          "sha256_source": "hashed",
+          "size": 821
+        },
+        "vae/diffusion_pytorch_model.safetensors": {
+          "sha256": "ca70d2202afe6415bdbcb8793ba8cd99fd159cfe6192381504d6c4d3036e0f04",
+          "sha256_source": "hf-metadata",
+          "size": 168120878
+        }
+      },
+      "flags": [
+        "not on disk under models/: weights are in the Hugging Face cache"
+      ],
+      "kind": "hf",
+      "mirror": false,
+      "path": "models/outpaint/klein",
+      "present": false,
+      "repo": "black-forest-labs/FLUX.2-klein-4B",
+      "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+      "scope": "smoke",
+      "upstream": null
+    },
+    "outpaint-lora": {
+      "date": null,
+      "files": {
+        "flux-outpaint-lora.safetensors": {
+          "sha256": "9623927f2471613e0c9d7810da3c39f0b277a448193b223ea3cee67d5750974a",
+          "sha256_source": "hashed",
+          "size": 76039072
+        }
+      },
+      "flags": [
+        "not on disk under models/: weights are in the Hugging Face cache"
+      ],
+      "kind": "hf",
+      "mirror": false,
+      "path": "models/outpaint/lora",
+      "present": false,
+      "repo": "fal/flux-2-klein-4B-outpaint-lora",
+      "revision": "b11770ac6a3cf9325dcf81742c12b1c4e257880f",
+      "scope": "smoke",
+      "upstream": null
+    },
+    "python": {
+      "kind": "python",
+      "scope": "moss",
+      "version": "3.12.13"
+    },
+    "zit": {
+      "date": null,
+      "files": {
+        ".gitattributes": {
+          "sha256": "caf3ca02d5e883f643e939cbed54f94237f94c171797f0dfea5e25c7e33315b3",
+          "sha256_source": "hashed",
+          "size": 1580
+        },
+        "README.md": {
+          "sha256": "05265475cbbfe3d6597f3f740f13963a8ca4c988a90a4798a1549bd99fa9c6b2",
+          "sha256_source": "hashed",
+          "size": 2893
+        },
+        "text_encoder/0.safetensors": {
+          "sha256": null,
+          "sha256_source": "not-hashed",
+          "size": 2145936704
+        },
+        "text_encoder/1.safetensors": {
+          "sha256": null,
+          "sha256_source": "not-hashed",
+          "size": 2128216857
+        },
+        "text_encoder/model.safetensors.index.json": {
+          "sha256": "aea4dce8e2b5ac2064193060c64a23620363bb91cc2cae11dc90e6d48b31d5f5",
+          "sha256_source": "hashed",
+          "size": 51332
+        },
+        "tokenizer/chat_template.jinja": {
+          "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+          "sha256_source": "hashed",
+          "size": 4168
+        },
+        "tokenizer/tokenizer.json": {
+          "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+          "sha256_source": "hashed",
+          "size": 11422650
+        },
+        "tokenizer/tokenizer_config.json": {
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95",
+          "sha256_source": "hashed",
+          "size": 692
+        },
+        "transformer/0.safetensors": {
+          "sha256": null,
+          "sha256_source": "not-hashed",
+          "size": 2134613189
+        },
+        "transformer/1.safetensors": {
+          "sha256": null,
+          "sha256_source": "not-hashed",
+          "size": 2146080675
+        },
+        "transformer/2.safetensors": {
+          "sha256": null,
+          "sha256_source": "not-hashed",
+          "size": 2130413997
+        },
+        "transformer/3.safetensors": {
+          "sha256": null,
+          "sha256_source": "not-hashed",
+          "size": 129578808
+        },
+        "transformer/model.safetensors.index.json": {
+          "sha256": "699e70b80e8725dcf320086dd7be898729dc922e07c80ad34e3a251423f74565",
+          "sha256_source": "hashed",
+          "size": 61606
+        },
+        "vae/0.safetensors": {
+          "sha256": null,
+          "sha256_source": "not-hashed",
+          "size": 165702761
+        },
+        "vae/model.safetensors.index.json": {
+          "sha256": "07c3f8a0b863c642f629f36bf8fd75bab57ebc03b82a63b8c0b625e2d5042870",
+          "sha256_source": "hashed",
+          "size": 17378
+        }
+      },
+      "flags": [
+        "no download metadata: revision unknown",
+        "large files without download metadata were not hashed"
+      ],
+      "kind": "hf",
+      "mirror": true,
+      "path": "models/zit-q8",
+      "present": true,
+      "repo": "mflux-community/z-image-turbo-mflux-q8",
+      "revision": null,
+      "scope": "smoke",
+      "upstream": {
+        "repo": "Tongyi-MAI/Z-Image-Turbo",
+        "revision": null
+      }
+    }
+  },
+  "format": 1
+}

@@ -1,0 +1,27 @@
+{
+ "query": "example_student",
+ "post_count": 1200,
+ "tag": {
+  "name": "example_student",
+  "post_count": 1200,
+  "category": 4
+ },
+ "related_tags": [
+  {
+   "tag": {
+    "name": "sample_bakery_story",
+    "post_count": 1000,
+    "category": 3
+   },
+   "frequency": 0.99
+  },
+  {
+   "tag": {
+    "name": "sample_spin_off",
+    "post_count": 1000,
+    "category": 3
+   },
+   "frequency": 0.01
+  }
+ ]
+}
